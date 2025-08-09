@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-09T20:11:39 IST" name="Surefire suite" finished-at="2025-08-09T20:12:19 IST" duration-ms="39904">
+    <groups>
+    </groups>
+    <test started-at="2025-08-09T20:11:39 IST" name="Surefire test" finished-at="2025-08-09T20:12:19 IST" duration-ms="39904">
+      <class name="Testcase.LeadershipTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Testcase.LeadershipTest@6a400542]" started-at="2025-08-09T20:11:51 IST" name="setUp" finished-at="2025-08-09T20:11:55 IST" duration-ms="3738" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="startReport()[pri:0, instance:Testcase.LeadershipTest@6a400542]" started-at="2025-08-09T20:11:55 IST" name="startReport" finished-at="2025-08-09T20:11:55 IST" duration-ms="229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startReport -->
+        <test-method signature="testTomCruiseBioClick20Times()[pri:0, instance:Testcase.LeadershipTest@6a400542]" started-at="2025-08-09T20:11:55 IST" name="testTomCruiseBioClick20Times" finished-at="2025-08-09T20:12:17 IST" duration-ms="22317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTomCruiseBioClick20Times -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:Testcase.LeadershipTest@6a400542]" started-at="2025-08-09T20:12:17 IST" name="flushReport" finished-at="2025-08-09T20:12:18 IST" duration-ms="340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Testcase.LeadershipTest@6a400542]" started-at="2025-08-09T20:12:18 IST" name="tearDown" finished-at="2025-08-09T20:12:19 IST" duration-ms="1324" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Testcase.LeadershipTest -->
+      <class name="Testcase.BrokenLinkTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Testcase.BrokenLinkTest@3c419631]" started-at="2025-08-09T20:11:39 IST" name="setUp" finished-at="2025-08-09T20:11:43 IST" duration-ms="4397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validateAllLinksOnHomePage()[pri:0, instance:Testcase.BrokenLinkTest@3c419631]" started-at="2025-08-09T20:11:43 IST" name="validateAllLinksOnHomePage" finished-at="2025-08-09T20:11:51 IST" duration-ms="7321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateAllLinksOnHomePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Testcase.BrokenLinkTest@3c419631]" started-at="2025-08-09T20:11:51 IST" name="tearDown" finished-at="2025-08-09T20:11:51 IST" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Testcase.BrokenLinkTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
